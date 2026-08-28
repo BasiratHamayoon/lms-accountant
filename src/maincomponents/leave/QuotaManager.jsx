@@ -16,7 +16,7 @@ import {
   X
 } from 'lucide-react';
 // Import the new Skeleton
-import LeaveQuotaSkeleton from '@maincomponents/skeletons/LeaveQuotaSkeleton';
+import LeaveQuotaSkeleton from '../Skeletons/LeaveQuotaSkeleton';
 
 const QuotaManager = ({ 
   data = null, 

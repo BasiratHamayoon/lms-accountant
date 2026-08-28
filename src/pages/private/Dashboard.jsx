@@ -28,7 +28,7 @@ import {
   PolarAngleAxis,
 } from 'recharts';
 import StatsCard from '@maincomponents/cards/StatsCard';
-import DashboardSkeleton from '@maincomponents/Skeletons/DashboardSkeleton';
+import DashboardSkeleton from '../../maincomponents/Skeletons/DashboardSkeleton';
 import { getDashboardSummary } from '@redux/actions/dashboard';
 import { clearErrors } from '@redux/slice/dashboardSlice';
 import { toast } from 'sonner';

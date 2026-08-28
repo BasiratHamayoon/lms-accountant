@@ -6,7 +6,7 @@ import {
   PieChart, Pie, Cell, Legend, Sector,
   BarChart, Bar
 } from 'recharts';
-import ChartSkeleton from '../skeletons/ChartSkeleton';
+import ChartSkeleton from '../Skeletons/ChartSkeleton';
 
 export const UnifiedChart = ({
   data, type = 'curve', config = {}, title, isRTL = false, className = '',
